@@ -1,0 +1,32 @@
+[
+  {
+    "emailSubject": "Service",
+    "emailSender": "noreply@x.com",
+    "emailLength": 245,
+    "emailDate": "2021-11-4"
+  },
+  {
+    "emailSubject": "Test1",
+    "emailSender": "support@yahoo.com",
+    "emailLength": 312,
+    "emailDate": "2023-12-17"
+  },
+  {
+    "emailSubject": "test3",
+    "emailSender": "r@z.com",
+    "emailLength": 156,
+    "emailDate": "2025-11-16"
+  },
+  {
+    "emailSubject": "Test3",
+    "emailSender": "test@t.com",
+    "emailLength": 18,
+    "emailDate": "2024-11-15"
+  },
+  {
+    "emailSubject": "Order Confirmation",
+    "emailSender": "orders@gmail.com",
+    "emailLength": 56,
+    "emailDate": "2025-12-15"
+  }
+]
